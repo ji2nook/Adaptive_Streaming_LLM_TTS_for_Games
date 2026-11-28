@@ -18,6 +18,7 @@
 - [트러블슈팅](#-트러블슈팅)
 - [저장소 구조](#-저장소-구조)
 - [실행 방법](#️-실행-방법)
+- [관련 프로젝트](#-관련-프로젝트)
 - [라이선스 및 기여](#-라이선스-및-기여)
 
 ---
@@ -292,6 +293,12 @@ python -m client.main
 # MOS 오프라인 평가 (results/audio/ 의 WAV 파일 평가)
 python tools/evaluate_mos.py
 ```
+
+---
+
+## 🔗 관련 프로젝트
+
+- [CharacterMind for Godot](https://github.com/ji2nook/CharacterMind_for_Godot): 기억, 감정, 가드레일을 갖춘 Godot 4용 AI NPC 프레임워크. 음성 출력 이전의 LLM 응답 생성 부분을 다룹니다.
 
 ---
 
